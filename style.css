@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:white;
+     font-family: 'Montserrat', sans-serif;
+}
+.logo img{
+    width: 130px;
+    margin-bottom:15px;
+}
+.container{
+    width:350px;
+    background:white;
+    padding:40px 30px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:30px; 
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:30px;
+}
+
+
+.input-group i{
+    position:absolute;
+    right:4%;
+    top:50%;
+    transform:translateY(-50%);
+    color:#888;
+}
+
+.input-group input{
+    width:100%;
+    border:none;
+    border-bottom:2px solid #ccc;
+    padding:10px 0 10px 30px;
+    font-size:15px;
+    outline:none;
+    background:transparent;
+}
+
+
+.input-group label{
+    position:absolute;
+    left:30px;
+    top:10px;
+    color:#888;
+    font-size:15px;
+    transition:0.3s;
+    pointer-events:none;
+}
+.input-group input:focus{
+    border-bottom:2px solid #156EA8;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label{
+    top:-10px;
+    font-size:12px;
+    color:#156EA8;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#E21F2D;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+button:hover{
+    background:#b71c24;
+}
+
+
+.link{
+    text-align:center;
+    margin-top:15px;
+    font-size:14px;
+}
+
+.link a{
+    text-decoration:none;
+    color:#156EA8;
+}
+
+.forgot-link{
+    display: block;
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.forgot-link:hover{
+    color: #156EA8;
+}
+
+.info-text{
+    text-align: center;
+    color: #156EA8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
